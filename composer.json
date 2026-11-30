@@ -5,6 +5,7 @@
 	"require": {
 		"php": ">=5.6.0",
 		"sy/stopwatch": "^1",
+		"sy/template": "^3",
 		"psr/log": "^1.1"
 	},
 	"require-dev": {
@@ -24,5 +25,13 @@
 	},
 	"provide": {
 		"psr/log-implementation": "1.0"
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Sy\\Debug\\Tests\\": "tests/"
+		}
+	},
+	"scripts": {
+		"test": "XDEBUG_MODE=coverage phpunit --coverage-text --coverage-filter src tests"
 	}
 }
